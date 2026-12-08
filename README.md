@@ -1,5 +1,7 @@
 # Sales Analytics Dashboard
 
+**English** | [Русский](README.ru.md)
+
 An end-to-end data analytics project: e-commerce sales data lives in **PostgreSQL**, is loaded into
 **pandas**, cleaned and enriched, analysed with **14 Seaborn** and **14 Plotly Express** figures, and
 served in a **Dash** web application with filters, KPIs and CSV export. The written deliverable — a
